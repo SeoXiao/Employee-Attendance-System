@@ -1,0 +1,17 @@
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\bin\Debug\EmployeeAttendance.exe.config
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\bin\Debug\EmployeeAttendance.exe
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\bin\Debug\EmployeeAttendance.pdb
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.AssemblyReference.cache
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.Form1.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.Properties.Resources.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.GenerateResource.cache
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.CoreCompileInputs.cache
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.exe
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.pdb
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.RegisterForm.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.MainForm.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.Add_Employee.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.search.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.schedule.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.attenndance.resources
+C:\Users\Sherwin\source\repos\EmployeeAttendance\EmployeeAttendance\obj\Debug\EmployeeAttendance.leaveControl1.resources
